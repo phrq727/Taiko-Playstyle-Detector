@@ -39,8 +39,8 @@ else:
 current_style = ""
 
 # ok
-VK_A, VK_J = 65, 74
-VK_D, VK_L = 68, 76
+VK_A, VK_H = 65, 72
+VK_D, VK_K = 68, 75
 VK_F13 = 124
 
 def on_press(key):
@@ -52,9 +52,9 @@ def on_press(key):
             return
 
         if hasattr(key, 'vk'):
-            if key.vk == VK_A or key.vk == VK_J:
+            if key.vk == VK_A or key.vk == VK_H:
                 current_style = "KKDD"
-            elif key.vk == VK_D or key.vk == VK_L:
+            elif key.vk == VK_D or key.vk == VK_K:
                 current_style = "KDDK"
             elif key.vk == VK_F13:
                 current_style = ""
